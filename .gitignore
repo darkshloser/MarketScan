@@ -1,3 +1,6 @@
+# MarketScan-specific: local scraped/cached data, not source
+data_cache/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
